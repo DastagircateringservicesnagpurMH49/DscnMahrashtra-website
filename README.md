@@ -6,7 +6,6 @@
 <meta name="theme-color" content="#100d09">
 
 <title>DCSN | Dastagir Catering Service Nagpur</title>
-
 <meta name="description" content="Dastagir Catering Service Nagpur. Premium Indian, Mughlai, Arabian, Chinese, Italian and Mexican catering.">
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -103,6 +102,25 @@ display:grid;grid-template-columns:repeat(3,1fr);gap:12px
 .contact p{color:#ccc;line-height:2;font-size:14px}
 .phone{color:var(--gold)!important;font-weight:600;margin-top:15px}
 
+.contact-numbers{
+display:flex;justify-content:center;
+flex-wrap:wrap;gap:20px;margin-top:25px
+}
+
+.contact-option{
+border:1px solid #604a27;
+padding:22px;min-width:230px
+}
+
+.contact-option h3{
+font:600 18px 'Cinzel',serif;
+color:var(--gold);margin-bottom:10px
+}
+
+.contact-option p{
+color:white;font-size:15px;font-weight:600
+}
+
 footer{
 text-align:center;padding:30px;color:#aaa;
 font-size:12px;border-top:1px solid #49371e;line-height:2
@@ -114,27 +132,6 @@ position:fixed;right:17px;bottom:17px;z-index:200;
 background:#25d366;color:white;padding:14px 20px;
 border-radius:30px;text-decoration:none;
 font-size:13px;font-weight:bold;box-shadow:0 5px 20px #0009
-}
-
-.contact-numbers{
-display:flex;justify-content:center;
-flex-wrap:wrap;gap:15px;margin-top:20px
-}
-
-.contact-option{
-border:1px solid #604a27;
-padding:18px 25px;
-min-width:220px;
-}
-
-.contact-option h3{
-color:var(--gold);
-font:600 16px 'Cinzel',serif;
-margin-bottom:8px
-}
-
-.contact-option p{
-color:white;font-size:14px
 }
 
 @media(max-width:750px){
@@ -187,23 +184,21 @@ section{padding:60px 6%}
 <a class="btn" href="#services">EXPLORE OUR SERVICES</a>
 
 <a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
-BOOK ON WHATSAPP - 1
+BOOK ON WHATSAPP
 </a>
 
-<a class="btn" href="https://wa.me/917030011126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+<a class="btn" href="https://wa.me/917030001126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
 BOOK ON WHATSAPP - 2
 </a>
 
 </section>
 
 <section id="about">
-
 <div class="about">
 
 <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1000" alt="Catering presentation">
 
 <div>
-
 <h2>A Taste of Excellence</h2>
 
 <p>
@@ -225,8 +220,8 @@ we bring a world of flavours to your special occasions.
 <strong style="color:#d6ad60">Our Promise:</strong>
 Quality, taste and memorable experiences.
 </p>
-
 </div>
+
 </div>
 </section>
 
@@ -330,15 +325,10 @@ Quality, taste and memorable experiences.
 <div class="gallery">
 
 <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Food presentation" loading="lazy">
-
 <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700" alt="Fresh cuisine" loading="lazy">
-
 <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700" alt="Prepared meal" loading="lazy">
-
 <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Food spread" loading="lazy">
-
 <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Food platter" loading="lazy">
-
 <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Dining setup" loading="lazy">
 
 </div>
@@ -369,7 +359,7 @@ WHATSAPP NOW
 <h3>Contact Number 2</h3>
 <p>+91 70300 01126</p>
 
-<a class="btn" href="https://wa.me/917030011126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+<a class="btn" href="https://wa.me/917030001126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
 WHATSAPP NOW
 </a>
 </div>
@@ -390,7 +380,6 @@ WhatsApp Booking
 </a>
 
 <script>
-
 function toggleMenu(){
 document.getElementById('nav').classList.toggle('active');
 }
@@ -398,7 +387,6 @@ document.getElementById('nav').classList.toggle('active');
 function closeMenu(){
 document.getElementById('nav').classList.remove('active');
 }
-
 </script>
 
 </body>
