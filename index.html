@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b07">
+  <meta name="description" content="Dastagir Catering Service Nagpur — Indian, Mughlai, Arabian, Chinese, Italian and Mexican catering for weddings, parties and events.">
+  <title>DCSN | Dastagir Catering Service Nagpur</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: #100d09; color: #fff; font-family: 'Poppins', sans-serif; }
+    :root { --gold: #d6ad60; --panel: #19140e; }
+
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(16,13,9,.97); padding: 15px 7%;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid #604a27;
+    }
+    .logo { color: var(--gold); font: 700 25px 'Cinzel', serif; letter-spacing: 2px; }
+    nav { display: flex; gap: 22px; }
+    nav a { color: #fff; text-decoration: none; font-size: 12px; transition: .2s; }
+    nav a:hover { color: var(--gold); }
+    .menu { display: none; border: 0; background: none; color: var(--gold); font-size: 27px; cursor: pointer; }
+
+    .hero {
+      min-height: calc(100vh - 65px); display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      padding: 35px 5%; background: radial-gradient(ellipse at center, #2a1b0c, #090705 75%);
+    }
+    .hero-poster {
+      display: block; width: min(100%, 650px); max-height: 78vh;
+      object-fit: contain; border: 1px solid var(--gold);
+      box-shadow: 0 15px 55px #000; border-radius: 3px;
+    }
+    .hero-actions { margin-top: 22px; }
+    .btn {
+      display: inline-block; margin: 6px; padding: 13px 25px;
+      background: var(--gold); color: #17100a; text-decoration: none;
+      font-weight: 600; font-size: 13px; border: 1px solid var(--gold);
+      transition: .25s;
+    }
+    .btn:hover { background: #fff; border-color: #fff; transform: translateY(-3px); }
+    .btn-outline { background: transparent; color: var(--gold); }
+
+    section { padding: 80px 8%; }
+    .section-title { text-align: center; margin-bottom: 42px; }
+    .section-title small { color: var(--gold); letter-spacing: 4px; font-size: 11px; }
+    .section-title h2 { font: 600 34px 'Cinzel', serif; margin-top: 10px; }
+    .section-title h2 span, .gold { color: var(--gold); }
+
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
+    .about img { width: 100%; max-height: 420px; object-fit: cover; border: 1px solid var(--gold); }
+    .about h2 { color: var(--gold); font: 600 29px 'Cinzel', serif; margin-bottom: 18px; }
+    .about p { color: #d0c8bc; line-height: 1.9; font-size: 14px; }
+
+    .dark-section { background: var(--panel); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: #241c12; border: 1px solid #554020; overflow: hidden; transition: .25s; }
+    .card:hover { transform: translateY(-5px); border-color: var(--gold); }
+    .card img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .card h3 { color: var(--gold); font: 600 18px 'Cinzel', serif; padding: 17px 17px 7px; }
+    .card p { color: #c9c0b4; font-size: 13px; line-height: 1.7; padding: 0 17px 20px; }
+
+    .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .service { padding: 28px; border: 1px solid #604a27; text-align: center; }
+    .service h3 { color: var(--gold); font: 600 19px 'Cinzel', serif; margin-bottom: 10px; }
+    .service p { color: #c9c0b4; font-size: 13px; line-height: 1.8; }
+
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .gallery img { width: 100%; height: 210px; object-fit: cover; border: 1px solid #49371e; }
+
+    .contact { background: var(--panel); text-align: center; }
+    .contact p { color: #d0c8bc; font-size: 14px; line-height: 2; }
+    .phone { color: var(--gold); margin-top: 15px; font-weight: 600; }
+    footer { text-align: center; padding: 28px; color: #aaa; font-size: 12px; line-height: 2; border-top: 1px solid #49371e; }
+    footer span { color: var(--gold); }
+
+    .whatsapp {
+      position: fixed; right: 17px; bottom: 17px; z-index: 200;
+      background: #25d366; color: #fff; padding: 13px 18px;
+      border-radius: 30px; text-decoration: none; font-size: 13px;
+      font-weight: 600; box-shadow: 0 5px 20px #0009;
+    }
+
+    @media (max-width: 750px) {
+      header { padding: 13px 5%; }
+      .menu { display: block; }
+      nav {
+        display: none; position: absolute; top: 58px; left: 0; width: 100%;
+        background: #100d09; flex-direction: column; text-align: center; padding: 20px;
+      }
+      nav.active { display: flex; }
+      nav a { padding: 8px; }
+      section { padding: 60px 6%; }
+      .about { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .card img { height: 145px; }
+      .card h3 { font-size: 15px; }
+      .card p { font-size: 11px; }
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .gallery img { height: 145px; }
+      .section-title h2 { font-size: 29px; }
+    }
+    @media (max-width: 420px) {
+      .grid, .services { grid-template-columns: 1fr; }
+      .hero { padding: 22px 4%; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">DCSN</div>
+    <button class="menu" onclick="toggleMenu()" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#cuisines" onclick="closeMenu()">Cuisines</a>
+      <a href="#services" onclick="closeMenu()">Services</a>
+      <a href="#gallery" onclick="closeMenu()">Gallery</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-poster" src="dcsn-poster.png" alt="DCSN Dastagir Catering Service Nagpur — Taste Beyond Expectations">
+      <div class="hero-actions">
+        <a class="btn" href="#services">EXPLORE OUR SERVICES</a>
+        <a class="btn btn-outline" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank" rel="noopener">BOOK ON WHATSAPP</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1000" alt="Elegant catering food presentation" loading="lazy">
+        <div>
+          <h2>A Taste of Excellence</h2>
+          <p>Welcome to Dastagir Catering Service Nagpur. We believe every celebration deserves exceptional food, thoughtful presentation and warm hospitality.</p>
+          <br>
+          <p>From traditional Indian delicacies to international cuisines, we bring a variety of flavours to your special occasions.</p>
+          <br>
+          <p><strong class="gold">Our promise:</strong> Memorable food experiences for your celebrations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="cuisines">
+      <div class="section-title">
+        <small>EXPLORE OUR FLAVOURS</small>
+        <h2>Our <span>Cuisines</span></h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=700" alt="Indian cuisine" loading="lazy">
+          <h3>Indian</h3><p>Traditional favourites and much-loved Indian flavours.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700" alt="Mughlai-style food" loading="lazy">
+          <h3>Mughlai</h3><p>Rich preparations, aromatic spices and royal-inspired flavours.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700" alt="Arabian cuisine" loading="lazy">
+          <h3>Arabian</h3><p>Middle Eastern-inspired specialities and delicious grills.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=700" alt="Chinese cuisine" loading="lazy">
+          <h3>Chinese</h3><p>Popular Chinese-inspired dishes with bold flavours.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Italian cuisine" loading="lazy">
+          <h3>Italian</h3><p>Italian favourites, pasta and crowd-pleasing classics.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=700" alt="Mexican cuisine" loading="lazy">
+          <h3>Mexican</h3><p>Colourful Mexican-inspired dishes and vibrant flavours.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-title">
+        <small>MAKE EVERY OCCASION SPECIAL</small>
+        <h2>Our <span>Services</span></h2>
+      </div>
+      <div class="services">
+        <div class="service"><h3>Wedding Catering</h3><p>Food and hospitality for your special celebration.</p></div>
+        <div class="service"><h3>Birthday Parties</h3><p>Make birthdays memorable with a delicious spread.</p></div>
+        <div class="service"><h3>Corporate Events</h3><p>Catering for meetings, gatherings and business events.</p></div>
+        <div class="service"><h3>Private Events</h3><p>Personalised catering for your family and private functions.</p></div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-title">
+        <small>A FEAST FOR THE EYES</small>
+        <h2>Food <span>Gallery</span></h2>
+      </div>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Food presentation" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700" alt="Fresh cuisine" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700" alt="Prepared meal" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Food spread" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Food platter" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Dining setup" loading="lazy">
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-title">
+        <small>LET'S PLAN YOUR EVENT</small>
+        <h2>Contact <span>Us</span></h2>
+      </div>
+      <p>Looking for catering in Nagpur?</p>
+      <p>Tell us about your event and we'll get back to you.</p>
+      <p class="phone">+91 95958 44962</p>
+      <a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 <span>DCSN — Dastagir Catering Service</span></p>
+    <p>Nagpur, Maharashtra | All Rights Reserved</p>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20book%20catering." target="_blank" rel="noopener" aria-label="Book DCSN catering on WhatsApp">WhatsApp Booking</a>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('nav');
+      const button = document.querySelector('.menu');
+      nav.classList.toggle('active');
+      button.setAttribute('aria-expanded', nav.classList.contains('active'));
+    }
+    function closeMenu() {
+      document.getElementById('nav').classList.remove('active');
+      document.querySelector('.menu').setAttribute('aria-expanded', 'false');
+    }
+  </script>
+</body>
+</html>
