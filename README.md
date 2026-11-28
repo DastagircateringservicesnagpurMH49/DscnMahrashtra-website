@@ -1,10 +1,17 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#100d09">
+
 <title>DCSN | Dastagir Catering Service Nagpur</title>
-<meta name="description" content="Dastagir Catering Service Nagpur. Premium Indian, Mughlai, Arabian, Chinese, Italian and Mexican catering."><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"><style>
+
+<meta name="description" content="Dastagir Catering Service Nagpur. Premium Indian, Mughlai, Arabian, Chinese, Italian and Mexican catering.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{background:#100d09;color:white;font-family:'Poppins',sans-serif}
@@ -109,6 +116,27 @@ border-radius:30px;text-decoration:none;
 font-size:13px;font-weight:bold;box-shadow:0 5px 20px #0009
 }
 
+.contact-numbers{
+display:flex;justify-content:center;
+flex-wrap:wrap;gap:15px;margin-top:20px
+}
+
+.contact-option{
+border:1px solid #604a27;
+padding:18px 25px;
+min-width:220px;
+}
+
+.contact-option h3{
+color:var(--gold);
+font:600 16px 'Cinzel',serif;
+margin-bottom:8px
+}
+
+.contact-option p{
+color:white;font-size:14px
+}
+
 @media(max-width:750px){
 header{padding:14px 5%}
 .menu{display:block}
@@ -131,9 +159,15 @@ section{padding:60px 6%}
 @media(max-width:420px){
 .grid,.services{grid-template-columns:1fr}
 }
-</style></head><body><header>
+</style>
+</head>
+
+<body>
+
+<header>
 <div class="logo">DCSN</div>
 <button class="menu" onclick="toggleMenu()">☰</button>
+
 <nav id="nav">
 <a href="#home" onclick="closeMenu()">Home</a>
 <a href="#about" onclick="closeMenu()">About</a>
@@ -142,93 +176,221 @@ section{padding:60px 6%}
 <a href="#gallery" onclick="closeMenu()">Gallery</a>
 <a href="#contact" onclick="closeMenu()">Contact</a>
 </nav>
-</header><main><section class="hero" id="home"><!-- Upload your poster to GitHub as dcsn-poster.png --><img src="dcsn-poster.png" alt="DCSN Dastagir Catering Service Nagpur"><a class="btn" href="#services">EXPLORE OUR SERVICES</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+<img src="dcsn-poster.png" alt="DCSN Dastagir Catering Service Nagpur">
+
+<a class="btn" href="#services">EXPLORE OUR SERVICES</a>
 
 <a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
-BOOK ON WHATSAPP
-</a></section><section id="about">
-<div class="about"><img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1000" alt="Catering presentation"><div>
-<h2>A Taste of Excellence</h2><p>
+BOOK ON WHATSAPP - 1
+</a>
+
+<a class="btn" href="https://wa.me/917030011126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+BOOK ON WHATSAPP - 2
+</a>
+
+</section>
+
+<section id="about">
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1000" alt="Catering presentation">
+
+<div>
+
+<h2>A Taste of Excellence</h2>
+
+<p>
 Welcome to Dastagir Catering Service Nagpur.
 We believe every celebration deserves exceptional food,
 beautiful presentation and unforgettable hospitality.
-</p><br><p>
+</p>
+
+<br>
+
+<p>
 From traditional Indian delicacies to international cuisines,
 we bring a world of flavours to your special occasions.
-</p><br><p><strong style="color:#d6ad60">Our Promise:</strong>
-Quality, taste and memorable experiences.</p>
-</div></div>
-</section><section class="dark" id="cuisines"><div class="title">
+</p>
+
+<br>
+
+<p>
+<strong style="color:#d6ad60">Our Promise:</strong>
+Quality, taste and memorable experiences.
+</p>
+
+</div>
+</div>
+</section>
+
+<section class="dark" id="cuisines">
+
+<div class="title">
 <small>EXPLORE OUR FLAVOURS</small>
 <h2>Our <span>Cuisines</span></h2>
-</div><div class="grid"><div class="card">
+</div>
+
+<div class="grid">
+
+<div class="card">
 <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=700" alt="Indian food">
 <h3>Indian Cuisine</h3>
 <p>Traditional Indian dishes and authentic flavours.</p>
-</div><div class="card">
+</div>
+
+<div class="card">
 <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700" alt="Mughlai food">
 <h3>Mughlai Cuisine</h3>
 <p>Royal preparations, aromatic spices and rich flavours.</p>
-</div><div class="card">
+</div>
+
+<div class="card">
 <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700" alt="Arabian food">
 <h3>Arabian Cuisine</h3>
 <p>Middle Eastern specialities and delicious grills.</p>
-</div><div class="card">
+</div>
+
+<div class="card">
 <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=700" alt="Chinese food">
 <h3>Chinese Cuisine</h3>
 <p>Popular Asian dishes with bold flavours.</p>
-</div><div class="card">
+</div>
+
+<div class="card">
 <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Italian food">
 <h3>Italian Cuisine</h3>
 <p>Italian favourites, pasta and classic creations.</p>
-</div><div class="card">
+</div>
+
+<div class="card">
 <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=700" alt="Mexican food">
 <h3>Mexican Cuisine</h3>
 <p>Colourful dishes and vibrant Mexican flavours.</p>
-</div></div>
-</section><section id="services"><div class="title">
+</div>
+
+</div>
+</section>
+
+<section id="services">
+
+<div class="title">
 <small>MAKE EVERY OCCASION SPECIAL</small>
 <h2>Our <span>Services</span></h2>
-</div><div class="services"><div class="service">
+</div>
+
+<div class="services">
+
+<div class="service">
 <h3>Wedding Catering</h3>
 <p>Make your special day unforgettable.</p>
-</div><div class="service">
+</div>
+
+<div class="service">
 <h3>Birthday Parties</h3>
 <p>Celebrate with delicious food and great hospitality.</p>
-</div><div class="service">
+</div>
+
+<div class="service">
 <h3>Corporate Events</h3>
 <p>Professional catering for business occasions.</p>
-</div><div class="service">
+</div>
+
+<div class="service">
 <h3>Private Events</h3>
 <p>Personalised catering for your celebrations.</p>
-</div><div class="service">
+</div>
+
+<div class="service">
 <h3>Engagement Ceremonies</h3>
 <p>Celebrate beautiful moments with exceptional food.</p>
-</div><div class="service">
+</div>
+
+<div class="service">
 <h3>Special Functions</h3>
 <p>Catering for your memorable occasions.</p>
-</div></div>
-</section><section id="gallery"><div class="title">
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+
+<div class="title">
 <small>A FEAST FOR THE EYES</small>
 <h2>Food <span>Gallery</span></h2>
-</div><div class="gallery"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Food presentation" loading="lazy">
+</div>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Food presentation" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700" alt="Fresh cuisine" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700" alt="Prepared meal" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Food spread" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Food platter" loading="lazy">
-<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Dining setup" loading="lazy"></div>
-</section><section class="contact" id="contact"><div class="title">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Dining setup" loading="lazy">
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+
+<div class="title">
 <small>LET'S PLAN YOUR EVENT</small>
 <h2>Contact <span>Us</span></h2>
-</div><p>Looking for exceptional catering in Nagpur?</p>
-<p>Tell us about your event and let's make it memorable.</p><p class="phone">+91 95958 44962</p><a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
-ENQUIRE ON WHATSAPP
-</a></section></main><footer>
+</div>
+
+<p>Looking for exceptional catering in Nagpur?</p>
+<p>Tell us about your event and let's make it memorable.</p>
+
+<div class="contact-numbers">
+
+<div class="contact-option">
+<h3>Contact Number 1</h3>
+<p>+91 95958 44962</p>
+
+<a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+WHATSAPP NOW
+</a>
+</div>
+
+<div class="contact-option">
+<h3>Contact Number 2</h3>
+<p>+91 70300 01126</p>
+
+<a class="btn" href="https://wa.me/917030011126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+WHATSAPP NOW
+</a>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
 <p>© 2026 <span>DCSN – Dastagir Catering Service</span></p>
 <p>Nagpur, Maharashtra | All Rights Reserved</p>
-</footer><a class="whatsapp" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20book%20catering." target="_blank">
+</footer>
+
+<a class="whatsapp" href="#contact">
 WhatsApp Booking
-</a><script>
+</a>
+
+<script>
+
 function toggleMenu(){
 document.getElementById('nav').classList.toggle('active');
 }
@@ -236,5 +398,8 @@ document.getElementById('nav').classList.toggle('active');
 function closeMenu(){
 document.getElementById('nav').classList.remove('active');
 }
-</script></body>
+
+</script>
+
+</body>
 </html>
