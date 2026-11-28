@@ -6,155 +6,381 @@
 <meta name="theme-color" content="#100d09">
 
 <title>DCSN | Dastagir Catering Service Nagpur</title>
-<meta name="description" content="Dastagir Catering Service Nagpur. Premium Indian, Mughlai, Arabian, Chinese, Italian and Mexican catering.">
+
+<meta name="description" content="Premium Indian, Mughlai, Arabian, Chinese, Italian and Mexican catering in Nagpur.">
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#100d09;color:white;font-family:'Poppins',sans-serif}
-:root{--gold:#d6ad60}
-
-header{
-position:sticky;top:0;z-index:100;
-background:#100d09;padding:16px 7%;
-display:flex;justify-content:space-between;
-align-items:center;border-bottom:1px solid #604a27
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-.logo{font:700 26px 'Cinzel',serif;color:var(--gold)}
-nav{display:flex;gap:22px}
-nav a{color:white;text-decoration:none;font-size:12px}
-nav a:hover{color:var(--gold)}
-.menu{display:none;background:none;border:0;color:var(--gold);font-size:26px}
+html {
+scroll-behavior:smooth;
+}
 
-.hero{
-min-height:90vh;display:flex;flex-direction:column;
-align-items:center;justify-content:center;text-align:center;
+body {
+background:#100d09;
+color:white;
+font-family:'Poppins',sans-serif;
+}
+
+:root {
+--gold:#d6ad60;
+}
+
+header {
+position:sticky;
+top:0;
+z-index:100;
+background:#100d09;
+padding:16px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #604a27;
+}
+
+.logo {
+font:700 26px 'Cinzel',serif;
+color:var(--gold);
+}
+
+nav {
+display:flex;
+gap:22px;
+}
+
+nav a {
+color:white;
+text-decoration:none;
+font-size:12px;
+}
+
+nav a:hover {
+color:var(--gold);
+}
+
+.menu {
+display:none;
+background:none;
+border:0;
+color:var(--gold);
+font-size:26px;
+}
+
+.hero {
+min-height:90vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
 padding:35px 5%;
-background:radial-gradient(ellipse at center,#30200e,#090705 75%)
+background:radial-gradient(ellipse at center,#30200e,#090705 75%);
 }
 
-.hero img{
-width:min(100%,650px);max-height:75vh;
-object-fit:contain;border:1px solid var(--gold);
-box-shadow:0 15px 55px #000
+.hero img {
+width:min(100%,650px);
+max-height:75vh;
+object-fit:contain;
+border:1px solid var(--gold);
+box-shadow:0 15px 55px #000;
 }
 
-.btn{
-display:inline-block;margin:20px 5px 0;padding:14px 27px;
-background:var(--gold);color:#17100a;
-text-decoration:none;font-weight:600;font-size:13px;
-transition:.3s
-}
-.btn:hover{background:white;transform:translateY(-3px)}
-
-section{padding:80px 8%}
-.title{text-align:center;margin-bottom:40px}
-.title small{color:var(--gold);letter-spacing:4px}
-.title h2{font:600 34px 'Cinzel',serif;margin-top:12px}
-.title span{color:var(--gold)}
-
-.about{
-display:grid;grid-template-columns:1fr 1fr;
-gap:40px;align-items:center
-}
-.about img{width:100%;border:1px solid var(--gold)}
-.about h2{font:600 30px 'Cinzel',serif;color:var(--gold);margin-bottom:18px}
-.about p{color:#ccc;font-size:14px;line-height:1.9}
-
-.dark{background:#19140e}
-
-.grid{
-display:grid;grid-template-columns:repeat(3,1fr);
-gap:20px
+.btn {
+display:inline-block;
+margin:12px 5px 0;
+padding:14px 27px;
+background:var(--gold);
+color:#17100a;
+text-decoration:none;
+font-weight:600;
+font-size:13px;
+transition:.3s;
 }
 
-.card{
-background:#241c12;border:1px solid #554020;
-overflow:hidden;transition:.3s
+.btn:hover {
+background:white;
+transform:translateY(-3px);
 }
-.card:hover{transform:translateY(-6px);border-color:var(--gold)}
-.card img{width:100%;height:190px;object-fit:cover}
-.card h3{
+
+section {
+padding:80px 8%;
+}
+
+.title {
+text-align:center;
+margin-bottom:40px;
+}
+
+.title small {
+color:var(--gold);
+letter-spacing:4px;
+}
+
+.title h2 {
+font:600 34px 'Cinzel',serif;
+margin-top:12px;
+}
+
+.title span {
+color:var(--gold);
+}
+
+.about {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img {
+width:100%;
+border:1px solid var(--gold);
+}
+
+.about h2 {
+font:600 30px 'Cinzel',serif;
+color:var(--gold);
+margin-bottom:18px;
+}
+
+.about p {
+color:#ccc;
+font-size:14px;
+line-height:1.9;
+}
+
+.dark {
+background:#19140e;
+}
+
+.grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.card {
+background:#241c12;
+border:1px solid #554020;
+overflow:hidden;
+transition:.3s;
+}
+
+.card:hover {
+transform:translateY(-6px);
+border-color:var(--gold);
+}
+
+.card img {
+width:100%;
+height:190px;
+object-fit:cover;
+}
+
+.card h3 {
 font:600 18px 'Cinzel',serif;
-color:var(--gold);padding:17px 17px 7px
-}
-.card p{color:#ccc;font-size:13px;padding:0 17px 20px;line-height:1.7}
-
-.services{
-display:grid;grid-template-columns:repeat(2,1fr);
-gap:18px
-}
-.service{
-padding:28px;border:1px solid #604a27;text-align:center
-}
-.service h3{font:600 19px 'Cinzel',serif;color:var(--gold);margin-bottom:10px}
-.service p{color:#ccc;font-size:13px;line-height:1.8}
-
-.gallery{
-display:grid;grid-template-columns:repeat(3,1fr);gap:12px
-}
-.gallery img{width:100%;height:210px;object-fit:cover}
-
-.contact{background:#19140e;text-align:center}
-.contact p{color:#ccc;line-height:2;font-size:14px}
-.phone{color:var(--gold)!important;font-weight:600;margin-top:15px}
-
-.contact-numbers{
-display:flex;justify-content:center;
-flex-wrap:wrap;gap:20px;margin-top:25px
+color:var(--gold);
+padding:17px 17px 7px;
 }
 
-.contact-option{
+.card p {
+color:#ccc;
+font-size:13px;
+padding:0 17px 20px;
+line-height:1.7;
+}
+
+.services {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+}
+
+.service {
+padding:28px;
 border:1px solid #604a27;
-padding:22px;min-width:230px
+text-align:center;
 }
 
-.contact-option h3{
-font:600 18px 'Cinzel',serif;
-color:var(--gold);margin-bottom:10px
+.service h3 {
+font:600 19px 'Cinzel',serif;
+color:var(--gold);
+margin-bottom:10px;
 }
 
-.contact-option p{
-color:white;font-size:15px;font-weight:600
+.service p {
+color:#ccc;
+font-size:13px;
+line-height:1.8;
 }
 
-footer{
-text-align:center;padding:30px;color:#aaa;
-font-size:12px;border-top:1px solid #49371e;line-height:2
-}
-footer span{color:var(--gold)}
-
-.whatsapp{
-position:fixed;right:17px;bottom:17px;z-index:200;
-background:#25d366;color:white;padding:14px 20px;
-border-radius:30px;text-decoration:none;
-font-size:13px;font-weight:bold;box-shadow:0 5px 20px #0009
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
 }
 
-@media(max-width:750px){
-header{padding:14px 5%}
-.menu{display:block}
-nav{
-display:none;position:absolute;top:60px;left:0;width:100%;
-background:#100d09;flex-direction:column;text-align:center;padding:20px
-}
-nav.active{display:flex}
-nav a{padding:8px}
-section{padding:60px 6%}
-.about{grid-template-columns:1fr}
-.grid{grid-template-columns:repeat(2,1fr);gap:12px}
-.card img{height:145px}
-.card h3{font-size:15px}
-.card p{font-size:11px}
-.gallery{grid-template-columns:repeat(2,1fr)}
-.gallery img{height:145px}
+.gallery img {
+width:100%;
+height:210px;
+object-fit:cover;
 }
 
-@media(max-width:420px){
-.grid,.services{grid-template-columns:1fr}
+/* CONTACT SECTION */
+
+.contact {
+background:#19140e;
+text-align:center;
+}
+
+.contact p {
+color:#ccc;
+line-height:2;
+font-size:14px;
+}
+
+.contact-numbers {
+display:flex;
+justify-content:center;
+align-items:stretch;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.contact-card {
+background:#241c12;
+border:1px solid var(--gold);
+padding:25px 20px;
+width:260px;
+}
+
+.contact-card h3 {
+font:600 19px 'Cinzel',serif;
+color:var(--gold);
+margin-bottom:12px;
+}
+
+.contact-card .number {
+color:white;
+font-size:17px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.contact-card .btn {
+margin-top:10px;
+}
+
+footer {
+text-align:center;
+padding:30px;
+color:#aaa;
+font-size:12px;
+border-top:1px solid #49371e;
+line-height:2;
+}
+
+footer span {
+color:var(--gold);
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp {
+position:fixed;
+right:17px;
+bottom:17px;
+z-index:200;
+background:#25d366;
+color:white;
+padding:14px 20px;
+border-radius:30px;
+text-decoration:none;
+font-size:13px;
+font-weight:bold;
+box-shadow:0 5px 20px #0009;
+}
+
+@media(max-width:750px) {
+
+header {
+padding:14px 5%;
+}
+
+.menu {
+display:block;
+}
+
+nav {
+display:none;
+position:absolute;
+top:60px;
+left:0;
+width:100%;
+background:#100d09;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+nav.active {
+display:flex;
+}
+
+nav a {
+padding:8px;
+}
+
+section {
+padding:60px 6%;
+}
+
+.about {
+grid-template-columns:1fr;
+}
+
+.grid {
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+
+.card img {
+height:145px;
+}
+
+.card h3 {
+font-size:15px;
+}
+
+.card p {
+font-size:11px;
+}
+
+.gallery {
+grid-template-columns:repeat(2,1fr);
+}
+
+.gallery img {
+height:145px;
+}
+}
+
+@media(max-width:420px) {
+
+.grid,.services {
+grid-template-columns:1fr;
+}
+
+.contact-card {
+width:100%;
+}
 }
 </style>
 </head>
@@ -162,7 +388,9 @@ section{padding:60px 6%}
 <body>
 
 <header>
+
 <div class="logo">DCSN</div>
+
 <button class="menu" onclick="toggleMenu()">☰</button>
 
 <nav id="nav">
@@ -173,32 +401,37 @@ section{padding:60px 6%}
 <a href="#gallery" onclick="closeMenu()">Gallery</a>
 <a href="#contact" onclick="closeMenu()">Contact</a>
 </nav>
+
 </header>
 
 <main>
+
+<!-- HOME -->
 
 <section class="hero" id="home">
 
 <img src="dcsn-poster.png" alt="DCSN Dastagir Catering Service Nagpur">
 
-<a class="btn" href="#services">EXPLORE OUR SERVICES</a>
-
-<a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
-BOOK ON WHATSAPP
+<a class="btn" href="#services">
+EXPLORE OUR SERVICES
 </a>
 
-<a class="btn" href="https://wa.me/917030001126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
-BOOK ON WHATSAPP - 2
+<a class="btn" href="#contact">
+BOOK YOUR EVENT
 </a>
 
 </section>
 
+<!-- ABOUT -->
+
 <section id="about">
+
 <div class="about">
 
 <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1000" alt="Catering presentation">
 
 <div>
+
 <h2>A Taste of Excellence</h2>
 
 <p>
@@ -220,10 +453,14 @@ we bring a world of flavours to your special occasions.
 <strong style="color:#d6ad60">Our Promise:</strong>
 Quality, taste and memorable experiences.
 </p>
+
 </div>
 
 </div>
+
 </section>
+
+<!-- CUISINES -->
 
 <section class="dark" id="cuisines">
 
@@ -271,7 +508,10 @@ Quality, taste and memorable experiences.
 </div>
 
 </div>
+
 </section>
+
+<!-- SERVICES -->
 
 <section id="services">
 
@@ -313,7 +553,10 @@ Quality, taste and memorable experiences.
 </div>
 
 </div>
+
 </section>
+
+<!-- GALLERY -->
 
 <section id="gallery">
 
@@ -325,14 +568,22 @@ Quality, taste and memorable experiences.
 <div class="gallery">
 
 <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Food presentation" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700" alt="Fresh cuisine" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700" alt="Prepared meal" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Food spread" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Food platter" loading="lazy">
+
 <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Dining setup" loading="lazy">
 
 </div>
+
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
@@ -346,22 +597,42 @@ Quality, taste and memorable experiences.
 
 <div class="contact-numbers">
 
-<div class="contact-option">
-<h3>Contact Number 1</h3>
-<p>+91 95958 44962</p>
+<!-- FIRST WHATSAPP NUMBER -->
 
-<a class="btn" href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+<div class="contact-card">
+
+<h3>Contact Number 1</h3>
+
+<p class="number">+91 95958 44962</p>
+
+<a class="btn"
+href="https://wa.me/919595844962?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering."
+target="_blank"
+rel="noopener">
+
 WHATSAPP NOW
+
 </a>
+
 </div>
 
-<div class="contact-option">
-<h3>Contact Number 2</h3>
-<p>+91 70300 01126</p>
+<!-- SECOND WHATSAPP NUMBER -->
 
-<a class="btn" href="https://wa.me/917030001126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering." target="_blank">
+<div class="contact-card">
+
+<h3>Contact Number 2</h3>
+
+<p class="number">+91 70300 01126</p>
+
+<a class="btn"
+href="https://wa.me/917030001126?text=Hello%20DCSN%2C%20I%20want%20to%20enquire%20about%20catering."
+target="_blank"
+rel="noopener">
+
 WHATSAPP NOW
+
 </a>
+
 </div>
 
 </div>
@@ -371,22 +642,29 @@ WHATSAPP NOW
 </main>
 
 <footer>
+
 <p>© 2026 <span>DCSN – Dastagir Catering Service</span></p>
+
 <p>Nagpur, Maharashtra | All Rights Reserved</p>
+
 </footer>
+
+<!-- FLOATING BUTTON GOES TO CONTACT SECTION -->
 
 <a class="whatsapp" href="#contact">
 WhatsApp Booking
 </a>
 
 <script>
-function toggleMenu(){
+
+function toggleMenu() {
 document.getElementById('nav').classList.toggle('active');
 }
 
-function closeMenu(){
+function closeMenu() {
 document.getElementById('nav').classList.remove('active');
 }
+
 </script>
 
 </body>
